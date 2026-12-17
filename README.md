@@ -354,6 +354,8 @@ Please feel free to open [pull requests](https://github.com/autonomousdrivingkr/
   - Planning-focused benchmark with PDMS / EPDMS metrics; NAVSIM v2 adds pseudo-simulation for two-stage evaluation (CoRL 2025).
 - **Bench2Drive: Towards Multi-Ability Benchmarking of Closed-Loop End-To-End Autonomous Driving** (NeurIPS 2024) [[Paper](https://arxiv.org/abs/2406.03877)] [[GitHub](https://github.com/Thinklab-SJTU/Bench2Drive)]
   - CARLA-based closed-loop benchmark for end-to-end driving across 44 interactive scenario types.
+- **RoadData.AI Real Driving Events and Scenarios** [[Dataset](https://huggingface.co/datasets/roaddata-ai/real-driving-events-and-scenarios)] [[Website](https://catalog.roaddata.ai/scenario-library/?utm_source=github&utm_medium=repo&utm_campaign=awesome-autonomous-driving)]
+  - Real dashcam driving events from the New York–New Jersey metro with the vehicle's motion data, plus real pedestrian and cyclist crossings as runnable OpenSCENARIO scenarios.
 - **KAIST Urban Dataset / MulRan-style Korean localization datasets**
   - Keep Korean-road and Korean-traffic-specific resources in this section where possible.
 
