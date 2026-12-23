@@ -260,6 +260,8 @@ Please feel free to open [pull requests](https://github.com/autonomousdrivingkr/
   - Yixiao Wei, et al.
 - **Scene Transformer: A Unified Architecture for Predicting Multiple Agent Trajectories** [[Paper](https://arxiv.org/abs/2106.08417)]
   - Junru Gu, et al.
+- **A hybrid framework fusing large language models and kinematic trajectory model for physically plausible lane change trajectory prediction** [[Paper](https://doi.org/10.1016/j.trc.2026.106215)]
+  - Zhuo Cao, Zuduo Zheng, Yunxiao Shi, Mehmet Yildirimoglu, Min Xu, Shimul (Md. Mazharul) Haque
 
 ### Decision Making
 - **Planning and Decision-Making for Autonomous Vehicles** [[Paper](https://www.annualreviews.org/doi/10.1146/annurev-control-060117-105157)]
