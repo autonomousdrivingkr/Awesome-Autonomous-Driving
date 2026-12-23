@@ -374,6 +374,7 @@ Please feel free to open [pull requests](https://github.com/autonomousdrivingkr/
 - **Planning Algorithms** — Steven M. LaValle [[Book](http://lavalle.pl/planning/)]
 - **Principles of Robot Motion: Theory, Algorithms, and Implementations** — Howie Choset, et al. [[Book](https://mitpress.mit.edu/9780262033275/principles-of-robot-motion/)]
 - **Computer Vision: Algorithms and Applications** — Richard Szeliski [[Book](https://szeliski.org/Book/)]
+- **The Field Guide to Non-Visual Motion Tracking: From Sensors to Self-Improving Systems** — Abduallah Mohamed, Christian Claudel [[Book](https://abduallahmohamed.com/nvmt/)] [[Code](https://github.com/abduallahmohamed/nvmt)]
 
 ## Videos
 - **Self-Driving Cars lecture videos — Andreas Geiger (Tübingen)** [[Playlist](https://www.youtube.com/playlist?list=PL05umP7R6ij321zzKXK6XCQXAaaYjQbzr)]
@@ -406,6 +407,9 @@ Please feel free to open [pull requests](https://github.com/autonomousdrivingkr/
   - Increasingly useful for 3D scene reconstruction and radiance-field-based research.
 - **Superhighway** [[Guide](https://superhighway.walls.sh/guides/automotive-research-agent)]
   - Build a Python agent that researches automotive markets, OEM strategies, EV adoption metrics, and charging infrastructure using live web search. Pay-per-call with USDC via x402.
+
+- **nvmt** [[GitHub](https://github.com/abduallahmohamed/nvmt)] [[PyPI](https://pypi.org/project/nvmt/)]
+  - Python tracker fusing IMU, GNSS, compass and wheel speed, tested on a real drive.
 
 ### Simulation and Evaluation
 - **CARLA Simulator** [[Website](https://carla.org/)] [[Docs](https://carla.readthedocs.io/)] [[GitHub](https://github.com/carla-simulator/carla)]
