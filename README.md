@@ -354,6 +354,8 @@ Please feel free to open [pull requests](https://github.com/autonomousdrivingkr/
   - Planning-focused benchmark with PDMS / EPDMS metrics; NAVSIM v2 adds pseudo-simulation for two-stage evaluation (CoRL 2025).
 - **Bench2Drive: Towards Multi-Ability Benchmarking of Closed-Loop End-To-End Autonomous Driving** (NeurIPS 2024) [[Paper](https://arxiv.org/abs/2406.03877)] [[GitHub](https://github.com/Thinklab-SJTU/Bench2Drive)]
   - CARLA-based closed-loop benchmark for end-to-end driving across 44 interactive scenario types.
+- **DEPLOY Registry** [[Website](https://registry.deploy.report/robotaxis)] [[Dataset](https://huggingface.co/datasets/deployreport/deploy-registry)] [[API](https://registry.deploy.report/docs/v1)]
+  - Sourced records of robotaxi and autonomous vehicle deployments, operators, incidents, recalls and regulations by city; weekly CC BY 4.0 snapshot.
 - **KAIST Urban Dataset / MulRan-style Korean localization datasets**
   - Keep Korean-road and Korean-traffic-specific resources in this section where possible.
 
