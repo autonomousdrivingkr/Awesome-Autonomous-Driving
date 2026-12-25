@@ -413,6 +413,8 @@ Please feel free to open [pull requests](https://github.com/autonomousdrivingkr/
 - **nuPlan Devkit** [[GitHub](https://github.com/motional/nuplan-devkit)]
 - **CommonRoad** [[Website](https://commonroad.in.tum.de/)]
 - **NVIDIA Isaac Sim** [[Website](https://developer.nvidia.com/isaac/sim)]
+- **qnsai-constraint-bench** [[GitHub](https://github.com/ofraMesseJ/qnsai-constraint-bench)]
+  - Zero-dependency Rust neuro-symbolic safety constraint verifier (288.9 ns/op) and QUBO task-allocation benchmark with C-ABI FFI for autonomous robotics and ROS 2.
 
 ## Conference and Workshop Channels
 - **CVPR** [[Website](https://cvpr.thecvf.com/)]
